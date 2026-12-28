@@ -1,0 +1,20 @@
+{
+  "name": "bug-replay",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:shop": "npm run dev -w shop",
+    "dev:api": "npm run dev -w api",
+    "build": "npm run build --workspaces --if-present",
+    "dev:dashboard": "npm run dev -w dashboard",
+    "build:web": "npm run build -w @bug-replay/recorder -w dashboard && node scripts/assets.mjs",
+    "deploy:api": "npm run build:web && npm run deploy -w api",
+    "deploy:shop": "npm run build -w shop && npm run deploy -w shop"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

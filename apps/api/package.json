@@ -1,0 +1,1 @@
+{"name":"api","private":true,"type":"module","scripts":{"dev":"wrangler dev","build":"tsc --noEmit && wrangler deploy --dry-run","deploy":"wrangler deploy"},"devDependencies":{"@types/node":"^26.6.12","wrangler":"^4.177.0"},"dependencies":{"@neondatabase/serverless":"^1.2.2","hono":"^5.0.6"}}

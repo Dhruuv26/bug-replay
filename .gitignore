@@ -1,0 +1,9 @@
+node_modules
+dist
+.env*
+*.tsbuildinfo
+.dev.vars
+.wrangler
+test-results
+playwright-report
+apps/api/public

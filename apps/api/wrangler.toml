@@ -1,0 +1,8 @@
+name = "bug-replay-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# dashboard and recorder.js, filled by "npm run build:web"
+[assets]
+directory = "./public"
